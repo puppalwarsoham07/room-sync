@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+numpy
+pydantic
+bcrypt
+python-multipart
+psycopg2-binary
